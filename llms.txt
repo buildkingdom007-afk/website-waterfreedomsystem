@@ -1,0 +1,19 @@
+# WFS in Brief
+
+> WFS in Brief gives short factual summaries of Water Freedom System, a DIY atmospheric water generator guide: key numbers, pros and cons, a household water calculator and a checklist. Independent; affiliate-funded.
+
+## Facts (checked 6 December 2026)
+- Digital DIY guide; parts not included; needs electricity.
+- Reported $39.69 one-time ($149 'regular'); 60-day refund through ClickBank.
+- EPA: home units about 1–20 L/day (0.3–5.3 gal).
+- CDC: store at least 1 gallon per person per day.
+- Marketing claims of 30–60 gallons/day are unsupported by data.
+
+## Pages
+- [Home](https://website-waterfreedomsystem.vercel.app/): Water Freedom System in 60 seconds: what it is, the reported price, the 60-day refund, realistic output from EPA data, and who it suits.
+- [One-page summary](https://website-waterfreedomsystem.vercel.app/water-freedom-system-summary/): A one-page Water Freedom System summary: what it is, who's behind it, how it works, realistic output, costs, refund and water safety.
+- [In numbers](https://website-waterfreedomsystem.vercel.app/water-freedom-system-in-numbers/): Key Water Freedom System figures: $39.69, $149, 60 days, 1–20 liters per day, 65°F and 30% humidity, 2.1 kWh per liter, and 1 gallon per person per day.
+- [Household water calculator](https://website-waterfreedomsystem.vercel.app/household-water-calculator/): Work out how much emergency water your household should store using CDC's 1 gallon per person per day, and compare it with EPA's home-unit output range.
+- [Pros & cons](https://website-waterfreedomsystem.vercel.app/water-freedom-system-pros-and-cons/): Water Freedom System pros and cons in brief: low price, refund and real physics against climate limits, extra costs, energy use and unsupported output claims.
+- [Before-you-buy checklist](https://website-waterfreedomsystem.vercel.app/before-you-buy/): Seven checks before buying Water Freedom System: climate, expectations, budget, skills, official checkout, refund reminder and a water-safety plan.
+- [FAQ](https://website-waterfreedomsystem.vercel.app/faq/): Fast answers about Water Freedom System: price, output, electricity, format, who sells it and whether it can replace your water supply.
